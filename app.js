@@ -81,7 +81,7 @@
     var host = document.querySelector('[data-clips="' + c.group + '"]'), a = document.createElement('article');
     a.className = 'clip';
     a.innerHTML = '<span class="stage-tag">' + c.stage + '</span><h3>' + c.title + '</h3><p>' + c.desc + '</p>' +
-      '<video controls playsinline preload="none" poster="assets/videos/' + c.id + '.jpg" src="assets/videos/' + c.id + '.mp4"></video>';
+      '<video controls playsinline preload="none" poster="' + c.id + '.jpg" src="' + c.id + '.mp4"></video>';
     host.appendChild(a);
   });
   document.addEventListener('play', function (e) {
