@@ -1,0 +1,172 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Mahmoud Tarek — The Journey</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="تجربة سينمائية تفاعلية بالعربية في ثمانية مشاهد تحكي رحلة مدرس فيزياء وعلوم: الحلم، الجامعة، التدريس، العلاقة بالطلاب، فيديوهات مختارة ورسالة ختامية. تتنقل بين المشاهد بالأزرار أو الأسهم أو السحب، وخلفياتها داكنة بأزرق كهربائي ومعادلات وذرات متحركة. تشبه فيلمًا وثائقيًا تفاعليًا أو صفحة هدية شخصية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Reem+Kufi:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+
+<div id="app" dir="rtl" lang="ar">
+  <canvas id="fx" aria-hidden="true"></canvas>
+
+  <header class="top">
+    <span class="brand" dir="ltr">MAHMOUD TAREK<i>/</i>THE JOURNEY</span>
+    
+  </header>
+
+  <main class="stage" id="stage">
+
+    <!-- المشهد 1: البداية -->
+    <section class="scene is-active" data-fx="intro" data-name="البداية" aria-label="البداية">
+      <div class="bg bg-intro"></div>
+      <div class="inner hero">
+        <div class="hero-text">
+          <p class="journey rv" style="--i:0">الرحلة</p>
+          <p class="eyebrow rv" style="--i:0">رحلة أستاذ اختار التدريس</p>
+          <h1 class="name rv" style="--i:1"><small>الأستاذ</small>محمود طارق</h1>
+          <p class="role rv" style="--i:2">مدرس علوم وفيزياء</p>
+                  </div>
+        <figure class="portrait rv" style="--i:2">
+          <img src="img/portrait-studio.jpg" width="1100" height="825" alt="الأستاذ محمود طارق مبتسمًا ومعقود اليدين">
+        </figure>
+      </div>
+    </section>
+
+    <!-- المشهد 2: الحلم -->
+    <section class="scene" data-fx="dream" data-name="الحلم" aria-label="الحلم">
+      <div class="bg bg-dream"></div>
+      <div class="inner center">
+        <p class="eyebrow rv" style="--i:0">الحلم</p>
+        <h2 class="big" data-split>بدأ الحلم بكلية الطب</h2>
+        <p class="lead rv" style="--i:4">كان يتمنى أن يلتحق بها. وحين جاء وقت التنسيق، لم يسمح له مجموعه بدخولها.</p>
+        <p class="soft rv" style="--i:6">وعند هذه النقطة، ظهر طريق آخر.</p>
+      </div>
+    </section>
+
+    <!-- المشهد 3: الجامعة والفيزياء -->
+    <section class="scene" data-fx="physics" data-name="الفيزياء" aria-label="الجامعة والفيزياء">
+      <div class="bg bg-physics"></div>
+      <div class="eqs" aria-hidden="true">
+        <span style="--x:8%;--y:20%;--d:0s">E = mc²</span>
+        <span style="--x:70%;--y:14%;--d:1.2s">F = ma</span>
+        <span style="--x:80%;--y:68%;--d:2.1s">v = λf</span>
+        <span style="--x:14%;--y:74%;--d:.7s">V = IR</span>
+        <span style="--x:46%;--y:84%;--d:1.7s">p = mv</span>
+      </div>
+      <div class="inner center">
+        <p class="eyebrow rv" style="--i:0">الجامعة</p>
+        <h2 class="big" data-split>كلية التربية، قسم الفيزياء</h2>
+        <p class="lead rv" style="--i:5">كان يحب الفيزياء، وكان يتمنى أن يصبح مدرسًا. فلما دخل المكان الذي كان يريده، حمد الله.</p>
+        <ul class="chips rv" style="--i:7">
+          <li>كلية التربية العام</li>
+          <li>قسم الفيزياء</li>
+          <li>حلم التدريس</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- المشهد 4: بداية الرحلة المهنية -->
+    <section class="scene" data-fx="journey" data-name="التدريس" aria-label="بداية مشوار التدريس">
+      <div class="bg bg-journey"></div>
+      <div class="inner">
+        <div class="split">
+          <div class="split-text">
+            <p class="eyebrow rv" style="--i:0">بداية المشوار</p>
+            <h2 class="big" data-split>ومن هنا بدأ مشوار التدريس</h2>
+            <p class="lead rv" style="--i:5">سبورة، وشرح يُعاد كلما احتاج الطالب أن يفهم، وطلاب يجلسون ليتعلموا.</p>
+          </div>
+          <figure class="photo rv" style="--i:3">
+            <img src="img/old-class.jpg" width="640" height="360" loading="lazy" alt="الأستاذ محمود في حصة قديمة أمام السبورة" style="object-position:30% 50%">
+          </figure>
+        </div>
+        <div class="timeline" data-clips="early"></div>
+      </div>
+    </section>
+
+    <!-- المشهد 5: الشغف -->
+    <section class="scene" data-fx="passion" data-name="الشغف" data-base="2.4s" aria-label="شغفه بالتدريس">
+      <div class="bg bg-passion"></div>
+      <div class="inner center wide">
+        <div class="quote-wrap">
+          <div class="mess" aria-hidden="true">
+            <p dir="ltr" style="--k:0">∇ × B = μ₀J + μ₀ε₀ ∂E/∂t</p>
+            <p dir="ltr" style="--k:1">iħ ∂ψ/∂t = Ĥψ</p>
+            <p dir="ltr" style="--k:2">ΔE = Σ f(εᵢ) − f(εᵢ + ξ)</p>
+            <p dir="ltr" style="--k:3">∮ B · dl = μ₀I</p>
+          </div>
+          <blockquote class="quote" data-split>نعمل على تحويل الفيزياء والعلوم المتكاملة إلى معادلة بسيطة</blockquote>
+          <p class="mark rv" style="--i:9" aria-hidden="true"><span class="heart">♥</span>
+            <svg viewBox="0 0 24 24" width="26" height="26"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8z M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z" fill="currentColor"/></svg></p>
+        </div>
+        <p class="bio rv" style="--i:9">الأستاذ محمود طارق، مدرس علوم وفيزياء. أحب الفيزياء فاختار قسمها في كلية التربية، وجعل هدفه أن يصل بها إلى طلابه ببساطة.</p>
+        <ul class="traits">
+          <li class="rv" style="--i:10">يشرح المفهوم ببساطة</li>
+          <li class="rv" style="--i:11">يعيد المعلومة ولا يمل</li>
+          <li class="rv" style="--i:12">يربط النظرية بحل المسائل</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- المشهد 6: العلاقة بالطلاب -->
+    <section class="scene" data-fx="students" data-name="الطلاب" aria-label="علاقته بالطلاب">
+      <div class="bg bg-students"></div>
+      <div class="inner">
+        <div class="split flip">
+          <div class="split-text">
+            <p class="eyebrow rv" style="--i:0">الطلاب</p>
+            <h2 class="big" data-split>يعاملهم كأنهم إخوته</h2>
+            <p class="lead rv" style="--i:5">يهتم بكل طالب، ويعيد الشرح بصبر، ولا يتركهم حتى يفهموا.</p>
+            <ul class="values rv" style="--i:7">
+              <li>الضمير</li>
+              <li>الصبر</li>
+              <li>التفاني</li>
+              <li>الاهتمام بالطلاب</li>
+            </ul>
+          </div>
+          <figure class="photo rv" style="--i:3">
+            <img src="img/class-hall.jpg" width="900" height="1202" loading="lazy" alt="قاعة مليئة بالطلاب يتابعون الحصة على السبورة وعلى الشاشة" style="object-position:50% 42%">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- المشهد 7: لحظات من الرحلة -->
+    <section class="scene" data-fx="moments" data-name="اللحظات" aria-label="لحظات من الرحلة">
+      <div class="bg bg-moments"></div>
+      <div class="inner">
+        <p class="eyebrow rv" style="--i:0">لحظات من الرحلة</p>
+        <h2 class="big" data-split>حكاية تُروى بالصوت والصورة</h2>
+        <div class="timeline" data-clips="m"></div>
+      </div>
+    </section>
+
+    <!-- المشهد 8: الرسالة والختام -->
+    <section class="scene" data-fx="final" data-name="الرسالة" aria-label="الرسالة والختام">
+      <div class="bg bg-final"></div>
+      <div class="inner center">
+        <div class="faces rv" style="--i:0" aria-hidden="true">
+          <img src="img/portrait-jacket.jpg" width="640" height="640" loading="lazy" alt="">
+          <img src="img/portrait-sweater.jpg" width="640" height="640" loading="lazy" alt="">
+        </div>
+        <article class="letter mine rv" style="--i:2"><h3>رسالة من مصطفى</h3><p>أستاذ محمود،</p><p>حابب أقول لحضرتك شكرًا على كل تعبك ومجهودك، وعلى كل مرة تعبت فيها علشان توصل المعلومة لينا.</p><p>أنا مقدّر جدًا إن حضرتك مش بتسيب طالب غير لما يفهم، وإنك بتعيد الشرح وبتحاول توصل المعلومة بأبسط طريقة.</p><p>والأجمل من الشرح نفسه هو طريقة تعاملك معانا، وإنك بتعاملنا كأننا إخواتك، وده شيء بيخلّي ليك مكانة خاصة عندنا.</p><p>حبيت أعمل لحضرتك الرحلة دي تقديرًا لمجهودك، وتعبيرًا بسيطًا عن امتناني لكل اللي قدمته لينا.</p><p>شكرًا لحضرتك على علمك وصبرك وأثرك الجميل.</p><p>مصطفى</p></article>
+        <article class="letter ours rv" style="--i:2"><h3>رسالة شكر من الطلاب</h3><p>إلى الأستاذ محمود طارق،</p><p>شكرًا لحضرتك على كل مجهود بذلته، وعلى صبرك وحرصك الدائم على أن تصل المعلومة لكل طالب.</p><p>شكرًا لأنك جعلت من الشرح رحلة نفهم فيها ونكتشف، ولأنك لم تكن مجرد مدرس يشرح درسًا، بل إنسان يهتم بطلابه ويحرص على نجاحهم.</p><p>سيظل أثرك الطيب وعلمك ومواقفك الجميلة حاضرًا في ذاكرتنا.</p><p>كل التقدير والاحترام لحضرتك.</p><p>طلابك</p></article>
+        <div class="actions rv" style="--i:5">
+          <a class="ghost" id="lnk-yt" href="#" target="_blank" rel="noopener noreferrer">قناته على يوتيوب</a>
+          <a class="ghost" id="lnk-fb" href="#" target="_blank" rel="noopener noreferrer">صفحته على فيسبوك</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <nav class="nav"><button class="cta" id="next" type="button">التالي</button></nav>
+</div>
+
+<noscript><p style="position:fixed;inset:auto 16px 16px;color:#eef3ff">يحتاج هذا الموقع إلى تفعيل جافاسكريبت.</p></noscript>
+
+<script src="content.js"></script>
+<script src="fx.js"></script>
+<script src="app.js"></script>
+
+</body></html>
